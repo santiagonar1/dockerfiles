@@ -10,6 +10,7 @@ ARG USER_GID=1000
 RUN apt update -y && apt upgrade -y
 RUN apt install -y build-essential \
     cmake \
+    ninja-build \
     clang \
     libc++-dev \
     libc++abi-dev \
